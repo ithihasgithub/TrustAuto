@@ -1,0 +1,33 @@
+{
+  "name": "trademyride",
+  "version": "1.0.0",
+  "description": "This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shreyas973/TradeMyRide.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Shreyas973/TradeMyRide/issues"
+  },
+  "homepage": "https://github.com/Shreyas973/TradeMyRide#readme",
+  "dependencies": {
+    "expo": "^54.0.10",
+    "expo-image-picker": "^17.0.8",
+    "expo-router": "^6.0.8",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-native": "^0.81.4",
+    "react-native-web": "^0.21.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
+  }
+}
